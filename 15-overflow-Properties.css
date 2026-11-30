@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#overflow {
+    height: 400px;
+    width: 300px;
+    border: 3px solid black;
+    margin-left: 5px;
+    /* overflow-properties */
+    overflow: visible;
+    overflow: hidden;
+    /* the using scoll value it will be added scroll bar in both x-axis, y-axis */
+    overflow: scroll;
+    /* the using auto value it will be added scroll bar in  x-axis */
+    overflow: auto;
+}
+
+main {
+    margin: 20px;
+    height: 400px;
+    width: 300px;
+    border: 2px solid red;
+    /* overflow-image propertied */
+    overflow: hidden;
+    overflow: scroll;
+    overflow: auto;
+    /* the overflow -y axis will be added that time x-axis scroll bar will be removed */
+    overflow-y: hidden;
+    overflow-x: auto;
+}
