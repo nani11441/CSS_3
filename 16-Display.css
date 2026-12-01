@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* div {
+    /* block level of div 
+    1.it covers entire width of the web page
+    1.here height and width is applicable
+    3.the margin is applicable for all sides
+    4.the padding is applicable is working */
+
+
+/* 
+border: 3px solid black;
+height: 200px;
+width: 200px;
+margin: 40px;
+display: inline;
+padding: 30px; 
+
+
+}*/
+
+span {
+    /* inline level of span 
+    1.it covers entire width of the content width
+    1.here height and width is not applicable
+    3.the margin is applicable for two sides only sides
+    4.the padding is applicable is working */
+    border: 3px solid green;
+    margin: 30px;
+    display: block;
+    padding: 20px;
+    height: 300px;
+    width: 500px;
+}
+
+img {
+    border: 3px solid red;
+    margin: 10px;
+    /* it will act like ainline but takes all block-level proprties   eg: input, img */
+    display: inline-block;
+}
+
+input {
+    border: 2px solid green;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    margin: 20px;
+}
+
+main {
+    border: 4px solid orange;
+    height: 300px;
+    width: 300px;
+}
+
+div {
+    border: 3px solid blueviolet;
+    height: 70px;
+    width: 70px;
+}
+
+#one {
+    background-color: aquamarine;
+}
+
+#two {
+    background-color: brown;
+    /* then we are using display none that time entire element will be removed parmanently ,the next element will be accupied the removed space*/
+    /* display: none; */
+    /* this visibility hidden is that not removed permanetly it will hidden the elment, so it can create a space of two elemnts */
+    visibility: hidden;
+}
+
+#three {
+    background-color: blueviolet;
+    /* visibility: hidden; */
+}
