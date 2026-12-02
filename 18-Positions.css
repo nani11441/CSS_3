@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#static {
+    height: 120px;
+    width: 120px;
+    border: 3px solid green;
+    background-color: red;
+    position: static;
+    top: 60px;
+    left: 50px;
+}
+
+#relative {
+    height: 120px;
+    width: 120px;
+    border: 3px solid green;
+    background-color: orange;
+    position: relative;
+    top: 60px;
+    left: 50px;
+    top: -20px;
+    bottom: 10px;
+}
