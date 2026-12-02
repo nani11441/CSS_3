@@ -4,7 +4,8 @@
     box-sizing: border-box;
 }
 
-section {
+
+/* section {
     height: 500px;
     border: 3px solid red;
 }
@@ -18,6 +19,8 @@ div {
 - it is independent
 eg : px,cm,m,mm */
 
+
+/* 
 #absolute {
     height: 150px;
     width: 600px;
@@ -29,7 +32,8 @@ eg : px,cm,m,mm */
 - it is dependent
 eg : %,vh,vw,e,rem */
 
-#relative {
+
+/* #relative {
     height: 200px;
     width: 50%;
     background-color: darkgreen;
@@ -38,8 +42,32 @@ eg : %,vh,vw,e,rem */
 main {
     /* vh-  means it is view port height
     vw-means it is view port width  */
-    height: 50vh;
-    width: 50vw;
-    border: 3px solid violet;
-    background-color: brown;
+
+
+/* height: 50vh;
+width: 50vw;
+border: 3px solid violet;
+background-color: brown;
+
+}
+*/
+
+div {
+    font-size: 8px;
+}
+
+p {
+    font-size: 10em;
+}
+
+html {
+    font-size: 5px;
+}
+
+#p1 {
+    font-size: 14rem;
+}
+
+#p2 {
+    font-size: 20px;
 }
