@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    height: 500px;
+    border: 3px solid red;
+}
+
+div {
+    border: 3px solid orange;
+}
+
+
+/* fixed everywhere
+- it is independent
+eg : px,cm,m,mm */
+
+#absolute {
+    height: 150px;
+    width: 600px;
+    background-color: brown;
+}
+
+
+/* changes with respect to other element
+- it is dependent
+eg : %,vh,vw,e,rem */
+
+#relative {
+    height: 200px;
+    width: 50%;
+    background-color: darkgreen;
+}
+
+main {
+    /* vh-  means it is view port height
+    vw-means it is view port width  */
+    height: 50vh;
+    width: 50vw;
+    border: 3px solid violet;
+    background-color: brown;
+}
