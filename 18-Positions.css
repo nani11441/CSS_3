@@ -4,7 +4,8 @@
     box-sizing: border-box;
 }
 
-#static {
+
+/* #static {
     height: 120px;
     width: 120px;
     border: 3px solid green;
@@ -24,4 +25,85 @@
     left: 50px;
     top: -20px;
     bottom: 10px;
+} */
+
+
+/* position absolute */
+
+
+/* section {
+    height: 500px;
+    width: 600px;
+    border: 3px solid red;
+    margin: 30px;
+}
+
+div {
+    height: 90px;
+    width: 90px;
+    border: 3px solid green;
+}
+
+#one {
+    background-color: orange;
+    /* position: absolute;
+    left: 20px;
+    right: 20px;
+    top: 10px; */
+
+
+/* 
+position: absolute;
+top: 10px;
+left: 10px;
+
+}
+#two {
+    background-color: blue;
+    position: absolute;
+}
+#three {
+    background-color: brown;
+    position: absolute;
+}
+*/
+
+
+/* #fixed {
+    height: 300px;
+    width: 300px;
+    border: 3px solid blueviolet;
+    background-color: brown;
+    position: fixed;
+    top: 20px;
+
+
+left: 30px;
+
+
+}*/
+
+p {
+    font-size: 3rem;
+}
+
+main {
+    height: 700px;
+    border: 3px solid brown;
+}
+
+#m1 {
+    background-color: blueviolet;
+}
+
+#sticky {
+    background-color: blue;
+}
+
+nav {
+    height: 90px;
+    border: 2px solid orange;
+    background-color: chocolate;
+    position: sticky;
+    top: 150px;
 }
