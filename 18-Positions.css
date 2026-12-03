@@ -88,7 +88,7 @@ p {
 }
 
 main {
-    height: 900px;
+    height: 930px;
     border: 3px solid brown;
 }
 
@@ -97,7 +97,7 @@ main {
 }
 
 #sticky {
-    background-color: blue;
+    background-color: aquamarine;
 }
 
 nav {
