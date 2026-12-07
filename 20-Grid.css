@@ -22,6 +22,8 @@ section {
     grid-template-columns: 100px auto;
     grid-template-rows: auto 100px;
     grid-template-columns: auto 100px;
+    grid-template-rows: auto auto;
+    grid-template-columns: 1fr 1fr 2fr;
 }
 
 
@@ -54,14 +56,26 @@ div {
 
 #G {
     background-color: brown;
+    /* grid Items rows */
+    grid-row-start: 1;
+    grid-row-end: 4;
+    grid-row: 1/4;
 }
 
 #R {
     background-color: silver;
+    /* grid items columns */
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-column: 2/4;
 }
 
 #I {
     background-color: red;
+    grid-row: 1/4;
+    grid-column: 2/4;
+    /* grid items area */
+    grid-area: 1/2/4/4;
 }
 
 #D {
