@@ -1,0 +1,55 @@
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+                    
+                    section {
+                        /* height: 550px;
+                        width: 500px;
+                        border: 3px solid olivedrab; */
+                        display: grid;
+                        grid-template-columns: repeat(4, 100px);
+                        grid-template-rows: repeat(4, 100px);
+                    }
+                    
+                    div {
+                        border: 2px solid sienna;
+                    }
+                    
+                    #one {
+                        background-color: orangered;
+                        grid-column: 1/5;
+                    }
+                    
+                    #two {
+                        background-color: silver;
+                        grid-row: 2/4;
+                    }
+                    
+                    #three {
+                        background-color: #d20b0b;
+                    }
+                    
+                    #four {
+                        background-color: #4b3e3e;
+                    }
+                    
+                    #five {
+                        background-color: #115b66;
+                    }
+                    
+                    #six {
+                        background-color: violet;
+                        grid-row: 2/4;
+                        grid-column: 4/5;
+                    }
+                    
+                    #seven {
+                        background-color: #295236;
+                    }
+                    
+                    #eight {
+                        background-color: #699c39;
+                        grid-column: 1/5;
+                    }
