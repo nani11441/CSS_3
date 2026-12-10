@@ -30,8 +30,7 @@
         transform: scale(40);
     }
 } */
-                                                                                                                                                                    
-                                                                                                                                                                    body {
+                                                                                                                                                                    /* body {
                                                                                                                                                                         height: 100vh;
                                                                                                                                                                         display: flex;
                                                                                                                                                                         justify-content: center;
@@ -56,8 +55,9 @@
                                                                                                                                                                             transform: rotate(360deg);
                                                                                                                                                                         }
                                                                                                                                                                     }
+                                                                                                                                                                     */
                                                                                                                                                                     
-                                                                                                                                                                    */ section {
+                                                                                                                                                                    section {
                                                                                                                                                                         height: 100vh;
                                                                                                                                                                         border: 3px solid black;
                                                                                                                                                                         animation: colors 1s 100ms ease infinite alternate;
