@@ -1,0 +1,91 @@
+                                                                                                                                                                    * {
+                                                                                                                                                                        margin: 0;
+                                                                                                                                                                        padding: 0;
+                                                                                                                                                                        box-sizing: border-box;
+                                                                                                                                                                    }
+                                                                                                                                                                    /* body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+                                                                                                                                                                    /* p {
+    transition: all 5s 100s ease;
+    animation-name: spider;
+    animation-duration: 12s;
+    animation-delay: 100ms;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-direction: reverse;
+    animation-direction: alternate;
+    animation-direction: alternate-reverse;
+}
+
+@keyframes spider {
+    from {
+        transform: scale(0.2);
+    }
+    to {
+        transform: scale(40);
+    }
+} */
+                                                                                                                                                                    
+                                                                                                                                                                    body {
+                                                                                                                                                                        height: 100vh;
+                                                                                                                                                                        display: flex;
+                                                                                                                                                                        justify-content: center;
+                                                                                                                                                                        align-items: center;
+                                                                                                                                                                    }
+                                                                                                                                                                    
+                                                                                                                                                                    #spinner {
+                                                                                                                                                                        height: 400px;
+                                                                                                                                                                        width: 400px;
+                                                                                                                                                                        border: 30px solid white;
+                                                                                                                                                                        border-radius: 50%;
+                                                                                                                                                                        border-top-color: blue;
+                                                                                                                                                                        border-bottom-color: gray;
+                                                                                                                                                                        animation: spinner 5s 100ms ease infinite normal;
+                                                                                                                                                                    }
+                                                                                                                                                                    
+                                                                                                                                                                    @keyframes spinner {
+                                                                                                                                                                        from {
+                                                                                                                                                                            transform: rotate(0deg);
+                                                                                                                                                                        }
+                                                                                                                                                                        to {
+                                                                                                                                                                            transform: rotate(360deg);
+                                                                                                                                                                        }
+                                                                                                                                                                    }
+                                                                                                                                                                    
+                                                                                                                                                                    */ section {
+                                                                                                                                                                        height: 100vh;
+                                                                                                                                                                        border: 3px solid black;
+                                                                                                                                                                        animation: colors 1s 100ms ease infinite alternate;
+                                                                                                                                                                    }
+                                                                                                                                                                    
+                                                                                                                                                                    @keyframes colors {
+                                                                                                                                                                        0% {
+                                                                                                                                                                            background-color: red;
+                                                                                                                                                                        }
+                                                                                                                                                                        10% {
+                                                                                                                                                                            background-color: blue;
+                                                                                                                                                                        }
+                                                                                                                                                                        20% {
+                                                                                                                                                                            background-color: green;
+                                                                                                                                                                        }
+                                                                                                                                                                        40% {
+                                                                                                                                                                            background-color: yellow;
+                                                                                                                                                                        }
+                                                                                                                                                                        50% {
+                                                                                                                                                                            background-color: brown;
+                                                                                                                                                                        }
+                                                                                                                                                                        70% {
+                                                                                                                                                                            background-color: chartreuse;
+                                                                                                                                                                        }
+                                                                                                                                                                        80% {
+                                                                                                                                                                            background-color: orange;
+                                                                                                                                                                        }
+                                                                                                                                                                        100% {
+                                                                                                                                                                            background-color: black;
+                                                                                                                                                                        }
+                                                                                                                                                                    }
