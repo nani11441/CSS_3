@@ -18,6 +18,7 @@ a {
 #text {
     /* text-decoration thickness */
     text-decoration-thickness: 3px;
+    /* text decoration style */
     text-decoration-style: wavy;
     text-decoration-style: solid;
     text-decoration-style: dashed;
@@ -30,9 +31,9 @@ a {
 
 #textident {
     /* text-indent */
-    text-indent: 50px;
+    text-indent: 90px;
     /* line-height */
-    line-height: 40px;
+    line-height: 30px;
     /* text-transform */
     text-transform: uppercase;
     text-transform: lowercase;
