@@ -1,7 +1,7 @@
 /* ! ::FIRST-LETTER */
 
 p::first-letter {
-    color: red;
+    color: orange;
     font-size: 30px;
 }
 
@@ -63,6 +63,6 @@ li::marker {
 /* ! PLACEHOLDER*/
 
 input::placeholder {
-    color: orangered;
+    color: blue;
     font-size: 10px;
 }
