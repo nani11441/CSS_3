@@ -40,14 +40,14 @@
     height: 330px;
     width: 600px;
     border: 2px solid black;
-    border-radius: 20px;
-    margin: 20px;
+    border-radius: 80px;
+    margin: 40px;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 15px 82px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 50px;
+    gap: 100px;
     background-color: bisque;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 5px 18px inset;
 }
@@ -61,21 +61,21 @@
 }
 
 .circle {
-    height: 45px;
-    width: 45px;
+    height: 65px;
+    width: 65px;
     background-color: royalblue;
     border-radius: 50%;
     position: absolute;
-    top: -45px;
+    top: -64px;
     left: 0px;
     transition-property: left;
-    transition-duration: 3s;
-    transition-delay: 100ms;
-    transition: left 3s 100ms;
+    transition-duration: 5s;
+    transition-delay: 200ms;
+    transition: left 10s 200ms;
 }
 
 .line:hover>.circle {
-    left: 320px;
+    left: 500px;
 }
 
 .ease {
