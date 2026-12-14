@@ -12,25 +12,26 @@
         /* display ;flex */
         display: flex;
         /* flex -directions */
-        /* flex-direction: row; */
-        /* flex-direction: row-reverse; */
-        /* flex-direction: column; */
-        /* flex-direction: column-reverse; */
+        flex-direction: row;
+        flex-direction: row-reverse;
+        flex-direction: column;
+        flex-direction: column-reverse;
         /* flex-wraps */
-        /* flex-wrap: nowrap; */
-        /* flex-wrap: wrap; */
-        /* flex-wrap: wrap-reverse; */
+        /* flex-wrap: nowrap;
+        flex-wrap: wrap;
+        flex-wrap: wrap-reverse; */
         /* gap values */
-        /* row-gap: 10px; */
-        /* column-gap: 20px; */
+        row-gap: 10px;
+        column-gap: 10px;
         gap: 20px;
         /* justify-ontent */
-        /* justify-content: start; */
+        justify-content: start;
         justify-content: center;
-        /* justify-content: end; */
-        /* justify-content: space-between; */
-        /* justify-content: space-around; */
-        /* justify-content: space-evenly; */
+        /*  justify-content: end; 
+        justify-content: space-between;
+        justify-content: space-around;
+        justify-content: space-evenly;
+        */
         /* ALIGN-items */
         align-items: flex-start;
         align-items: center;
