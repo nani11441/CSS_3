@@ -22,18 +22,18 @@
     
     #container:hover {
         /* transform translate */
-        transform: translateX(300px);
+        /* transform: translateX(300px);
         transform: translateY(300px);
         transform: translate(100px 300px);
         transform: translateX(-300px);
-        transform: translatey(-300px);
+        transform: translatey(-300px); */
         /* transform rotate */
-        transform: rotatex(90deg);
+        /* transform: rotatex(90deg);
         transform: rotatey(90deg);
         transform: rotate(360deg);
-        transform: rotate(-360deg);
+        transform: rotate(-360deg); */
         /* transform Scale */
-        transform: scalex(2);
+        /* transform: scalex(2);
         transform: scaley(2);
         transform: scalex(-2);
         transform: scaley(-2);
@@ -42,7 +42,7 @@
         transform: scalex(-0.5);
         transform: scaley(-0.3);
         transform: scale(2, 0.8);
-        transform: scale(4);
+        transform: scale(4); */
         /* Transform skew */
         transform: skewx(50deg);
         transform: skewx(-60deg);
