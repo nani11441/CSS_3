@@ -5,7 +5,7 @@
                         
                         input:focus {
                             color: brown;
-                            background-color: aqua;
+                            background-color: rgb(188, 194, 194);
                         }
                         
                         a:visited {
@@ -13,7 +13,7 @@
                         }
                         
                         a:link {
-                            color: blue;
+                            color: darkgoldenrod;
                         }
                         
                         a:active {
