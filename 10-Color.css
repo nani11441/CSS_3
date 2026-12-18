@@ -5,7 +5,7 @@
 }
 
 
-/* rgb colors */
+/*! rgb colors */
 
 #rgb {
     height: 300px;
@@ -21,7 +21,7 @@
 }
 
 
-/* rgba Colors */
+/*! rgba Colors */
 
 #color {
     height: 300px;
@@ -33,7 +33,7 @@
 }
 
 
-/* Hex-code or hexa decimal code */
+/*! Hex-code or hexa decimal code */
 
 #hex {
     height: 300px;
