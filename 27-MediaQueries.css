@@ -7,7 +7,8 @@
 
 /* !Example 1 */
 
-@media (min-width: 1024px) {
+
+/* @media (min-width: 1024px) {
     body {
         background-color: lightblue;
     }
@@ -55,7 +56,7 @@
         background-color: tomato;
         transform: rotate(45deg);
     }
-}
+} */
 
 
 /* !Example 2: */
