@@ -12,11 +12,11 @@
 p {
     margin: 20px;
     padding: 20px;
-    /* font-style */
+    /*! font-style */
     font-style: normal;
     font-style: italic;
     font-style: oblique;
-    /* font-size */
+    /*! font-size */
     font-size: large;
     font-size: larger;
     font-size: medium;
@@ -26,7 +26,7 @@ p {
     font-size: x-small;
     font-size: x-large;
     font-size: 10px;
-    /* font-weights */
+    /*! font-weights */
     font-weight: 100;
     font-weight: 200;
     font-weight: 300;
@@ -34,12 +34,12 @@ p {
     font-weight: 500;
     font-weight: 600;
     font-weight: 700;
-    /* font-family */
+    /*! font-family */
     font-family: 'Courier New', Courier, monospace;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    /* this is the google fonts -properties */
+    /*! this is the google fonts -properties */
     font-family: "Bitcount Single", system-ui;
-    /* embeded code in google fonts */
+    /*! embeded code in google fonts */
     font-family: "Caveat", cursive;
 }
