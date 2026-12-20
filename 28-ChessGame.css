@@ -30,7 +30,7 @@ td {
 
 table {
     margin: auto;
-    border: #ffffff 7px solid;
+    border: whitesmoke 7px solid;
 }
 
 #white:hover {
@@ -38,5 +38,5 @@ table {
 }
 
 #black:hover {
-    background: red;
+    background: green;
 }
